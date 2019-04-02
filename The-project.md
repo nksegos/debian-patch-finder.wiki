@@ -6,6 +6,8 @@ There are also 2 dependencies on non-vanilla libraries.Specifically:
 
 Both can be installed easily with `pip install <library_name>`.
 
+***
+
 ## Abstract rundown of codebase
 On each execution, the script downloads the cve list to ensure it's up to date, while deleting previous versions.
 
