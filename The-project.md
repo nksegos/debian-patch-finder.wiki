@@ -1,1 +1,1 @@
-# Supported patch links
+## Technicalities
