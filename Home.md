@@ -17,4 +17,5 @@ Unfortunately, I haven't found a way to actually access gitlab issues, as the Me
 
 ## Usage
 Currently the user can make a full year search for a specific Debian version. Both parameters are required.
+
 `patch-finder.py -y <year_to_search_CVE_entries_for> -d <distro version>`
