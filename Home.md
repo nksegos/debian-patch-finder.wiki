@@ -21,4 +21,5 @@ Currently the user can make a full year search for a specific Debian version. Bo
 `patch-finder.py -y <year_to_search_CVE_entries_for> -d <distro version>`
 
 The currently supported versions by the Security Team are jessie, stretch, buster and sid.
+
 The eligible years to make a CVE search for are 1999 to present.
